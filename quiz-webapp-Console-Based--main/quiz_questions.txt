@@ -1,0 +1,20 @@
+Q: What is the capital of India?
+A) Mumbai
+B) Delhi
+C) Chennai
+D) Kolkata
+Answer: B
+
+Q: What is 2 + 2?
+A) 3
+B) 4
+C) 5
+D) 6
+Answer: B
+
+Q: Which company developed Java?
+A) Apple
+B) Sun Microsystems
+C) Google
+D) Microsoft
+Answer: B
